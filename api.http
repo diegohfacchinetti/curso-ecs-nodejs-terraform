@@ -1,0 +1,14 @@
+@host = http://localhost:3000
+@contentType = application/json
+
+###
+GET {{host}}
+Content-Type: {{contentType}}
+
+###
+GET {{host}}/healthcheck
+Content-Type: {{contentType}}
+
+###
+GET {{host}}/api/v1/todos
+Content-Type: {{contentType}}

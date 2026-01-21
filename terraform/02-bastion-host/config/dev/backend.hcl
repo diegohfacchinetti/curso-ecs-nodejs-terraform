@@ -1,0 +1,5 @@
+bucket = " colocar nome do bucket que você criou no remote state"
+key    = "curso-ecs-nodejs-terr/dev/bastion-host/terraform.tfstate"
+region = "us-east-2"
+profile = "preencher só senão tiver usando o default,"
+dynamodb_table = "tflock-tfstate-2025-Id_da_conta"
